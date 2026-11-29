@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:48:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:19:12 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Barnard 68: Dark Molecular Cloud</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center…<br/>Credit: FORS Team, 8.2-meter VLT Antu, ESO</description>
+    </item>
     <item>
       <title>Apollo 17 VIP Site Anaglyph</title>
       <link>https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/</guid>
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
       <description>What spooky planet is this? Planet Earth on a dark and stormy night, of course. The ghostly scene was photographed at Hverir, a geothermally active area found along northeastern Iceland's volcanic landscape. Triggered by solar activity, geomagnetic storms have unleashed energetic particles trapped in Earth's magnetic field. Penetrating the planet's upper atmosphere at high latitudes, the particles create auroral displays in the starry night sky. Ghostly towers of steam and gas are venting from local fumaroles to dance against the eerie, greenish northern lights. For now, auroral activity on…<br/>Credit: Stéphane Vetter (Nuits sacrées)</description>
-    </item>
-    <item>
-      <title>Haunting the Cepheus Flare</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-october-30-haunting-the-cepheus-flare/</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Spooky shapes seem to haunt this dusty expanse, drifting through the night in the royal constellation Cepheus. Of course, the shapes are cosmic dust clouds visible in dimly reflected starlight. Far from your own neighborhood, they lurk above the plane of the Milky Way at the edge of the Cepheus Flare molecular cloud complex some 1,200 light-years away. Over 2 light-years across and brighter than most of the other ghostly apparitions, vdB 141 or Sh2-136 is also known as the Ghost Nebula. It lies at lower right in the starry field of view. Inside the Ghost Nebula are reddish telltale signs of…<br/>Credit: Mirko Tondinelli</description>
     </item>
   </channel>
 </rss>

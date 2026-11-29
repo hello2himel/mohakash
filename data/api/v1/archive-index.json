@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-28T21:48:03Z",
-  "count": 11480,
+  "generated_at": "2026-11-29T14:19:12Z",
+  "count": 11481,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-11-29",
+      "title": "Barnard 68: Dark Molecular Cloud",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "copyright": "FORS Team, 8.2-meter VLT Antu, ESO",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-11-28",
       "title": "Apollo 17 VIP Site Anaglyph",
