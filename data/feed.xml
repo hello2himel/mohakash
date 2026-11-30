@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:19:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:59:42 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Supermoon Before Star Cluster</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't…<br/>Credit: Zubuyer Kaolin</description>
+    </item>
     <item>
       <title>Barnard 68: Dark Molecular Cloud</title>
       <link>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-1-colors-of-the-moon/</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
       <description>What color is the Moon? It depends on the night -- and the time. Outside of the Earth's atmosphere, the dark Moon, which shines by reflected sunlight, appears a magnificently brown-tinged gray. The featured image highlights a collection of apparent colors of the full moon on Earth, documented by one astrophotographer over 10 years from different locations across Italy. A red- or yellow-colored moon usually indicates a moon seen near the horizon. There, some of the blue light has been scattered away by a long path through the Earth's atmosphere, sometimes laden with fine dust. A blue-colored…<br/>Credit: Marcella Giulia Pace</description>
-    </item>
-    <item>
-      <title>Night on a Spooky Planet</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <description>What spooky planet is this? Planet Earth on a dark and stormy night, of course. The ghostly scene was photographed at Hverir, a geothermally active area found along northeastern Iceland's volcanic landscape. Triggered by solar activity, geomagnetic storms have unleashed energetic particles trapped in Earth's magnetic field. Penetrating the planet's upper atmosphere at high latitudes, the particles create auroral displays in the starry night sky. Ghostly towers of steam and gas are venting from local fumaroles to dance against the eerie, greenish northern lights. For now, auroral activity on…<br/>Credit: Stéphane Vetter (Nuits sacrées)</description>
     </item>
   </channel>
 </rss>

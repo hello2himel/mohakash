@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T14:19:12Z",
-  "count": 11481,
+  "generated_at": "2026-11-30T16:59:42Z",
+  "count": 11482,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "title": "Supermoon Before Star Cluster",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "copyright": "Zubuyer Kaolin",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-11-29",
       "title": "Barnard 68: Dark Molecular Cloud",
