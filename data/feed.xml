@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:59:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:45:36 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>A Year of Sunspots</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can. To find out more details of what happened, though, ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to -- but impacted Dimorphos, on the…<br/>Credit: ESA, Hera mission</description>
+    </item>
     <item>
       <title>Supermoon Before Star Cluster</title>
       <link>https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <description>What’s causing this unusually long cloud on Mars? Known as the Arsia Mons Elongated Cloud (AMEC) and first recorded by NASA’s Viking Orbiter 2 in 1977, the strange cloud has been imaged in greater detail more recently by ESA’s robotic Mars Express spacecraft. The featured image is from 2018. The cloud forms only during spring and summer seasons and then only during morning hours. Made of water-ice, the most familiar process that causes cloud crystals to form around bits of dust would fail due to the thinness and lack of dust high in the Martian atmosphere. Leading speculation holds that dust…<br/>Credit: ESA, DLR, FU Berlin; Processing &amp; License: J. Cowart</description>
-    </item>
-    <item>
-      <title>Colors of the Moon</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-1-colors-of-the-moon/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-1-colors-of-the-moon/</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What color is the Moon? It depends on the night -- and the time. Outside of the Earth's atmosphere, the dark Moon, which shines by reflected sunlight, appears a magnificently brown-tinged gray. The featured image highlights a collection of apparent colors of the full moon on Earth, documented by one astrophotographer over 10 years from different locations across Italy. A red- or yellow-colored moon usually indicates a moon seen near the horizon. There, some of the blue light has been scattered away by a long path through the Earth's atmosphere, sometimes laden with fine dust. A blue-colored…<br/>Credit: Marcella Giulia Pace</description>
     </item>
   </channel>
 </rss>
