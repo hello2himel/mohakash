@@ -5,11 +5,18 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:45:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:51:05 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
     <item>
-      <title>A Year of Sunspots</title>
+      <title>The Curious Case of Abell 35</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust. The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula. Abell 35, however, does not fit in neatly with the other planetary nebulas. Ultraviolet light from the central binary’s white dwarf excites surrounding oxygen and hydrogen, causing the gas to glow blue and red, respectively. The system’s…<br/>Credit: Aldo Zanetti</description>
+    </item>
+    <item>
+      <title>Asteroids Didymos and Dimorphos After Impact</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</link>
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-3-comet-panstarrs-and-rainbow-meteor/</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
       <description>Did this meteor come from that comet? Probably not. Although many meteors do originate from comets, there are thousands of comets that have visited the inner Solar System recently, and matching meteors to them can be tricky. And to be clear, the pictured comet is far behind the streaking meteor. Comet C/2025 R3 (PanSTARRS) was captured from Hautacam, France in April when the giant space iceberg sported impressive ion (blue) and dust tails. Sand-sized rocky debris that enters Earth’s atmosphere typically appears as meteors, while the colorful foreground streak here may indicate a complicated…<br/>Credit: Eddy Metais</description>
-    </item>
-    <item>
-      <title>A Long Cloud on Mars</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What’s causing this unusually long cloud on Mars? Known as the Arsia Mons Elongated Cloud (AMEC) and first recorded by NASA’s Viking Orbiter 2 in 1977, the strange cloud has been imaged in greater detail more recently by ESA’s robotic Mars Express spacecraft. The featured image is from 2018. The cloud forms only during spring and summer seasons and then only during morning hours. Made of water-ice, the most familiar process that causes cloud crystals to form around bits of dust would fail due to the thinness and lack of dust high in the Martian atmosphere. Leading speculation holds that dust…<br/>Credit: ESA, DLR, FU Berlin; Processing &amp; License: J. Cowart</description>
     </item>
   </channel>
 </rss>

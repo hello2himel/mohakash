@@ -1,12 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T07:45:36Z",
-  "count": 11483,
+  "generated_at": "2026-12-02T05:51:05Z",
+  "count": 11484,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
     {
+      "date": "2026-12-02",
+      "title": "The Curious Case of Abell 35",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "copyright": "Aldo Zanetti",
+      "detail_path": "archive/2026.json"
+    },
+    {
       "date": "2026-12-01",
-      "title": "A Year of Sunspots",
+      "title": "Asteroids Didymos and Dimorphos After Impact",
       "media_type": "image",
       "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=480",
       "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
