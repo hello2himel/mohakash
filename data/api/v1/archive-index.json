@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-03T10:19:02Z",
-  "count": 11485,
+  "generated_at": "2026-12-04T07:19:37Z",
+  "count": 11486,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "title": "Northern Mercury from BepiColombo",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "copyright": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-03",
       "title": "The Dragon's Egg",

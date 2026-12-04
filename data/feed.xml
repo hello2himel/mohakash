@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:19:37 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Northern Mercury from BepiColombo</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet closest to the Sun! On November 21, after an 8…<br/>Credit: ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO</description>
+    </item>
     <item>
       <title>The Dragon's Egg</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette/</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <description>One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image from November 1, 2009. The dramatic illumination reveals the plumes that continuously spew into space from the south pole of Saturn's 500 kilometer diameter moon. Discovered by Cassini in 2005, the icy plumes are likely connected to an ocean beneath the ice shell of Enceladus. They supply material directly to Saturn's outer, tenuous E ring and make the surface of Enceladus as reflective as snow. Across the scene, Saturn's icy rings scatter sunlight toward Cassini's cameras…<br/>Credit: Cassini Imaging Team, SSI, JPL, ESA, NASA</description>
-    </item>
-    <item>
-      <title>The Not-So-Hidden Galaxy, IC 342</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>“I see” IC 342, the Hidden Galaxy! Today’s image peers through the plane of the Milky Way, through all its gas, dust and stars, to unveil this spiral galaxy. IC 342 (or Caldwell 5) is one of the brightest members of the IC 342/Maffei group of galaxies. Located about 10 million light years away, this group is quite close to the Local Group that includes our Milky Way. Inaccurate accounting of the crowded and dusty Milky Way foreground has led to misunderstandings in IC 342’s history, including the theory that the galaxy was ejected from the Local Group. IC 342 has its own dust intermittently…<br/>Credit: Artem Mironov</description>
     </item>
   </channel>
 </rss>
