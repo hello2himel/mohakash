@@ -1,8 +1,27 @@
 {
   "schema_version": "1.0.0",
   "year": 2026,
-  "count": 338,
+  "count": 339,
   "records": [
+    {
+      "schema_version": "1.0.0",
+      "date": "2026-12-05",
+      "title": "MESSENGER's First Day",
+      "explanation": "One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude meridian. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter's pioneering exploration of the rocky terrestrial world.\n\nTomorrow's picture: Sunday's Childe",
+      "media_type": "image",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1600",
+      "hd_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=2400",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "copyright": "NASA/JHU APL/CIW",
+      "credit": "NASA/JHU APL/CIW",
+      "alt_text": "Two maps of a hemisphere of Mercury. One in black and white and one in color.",
+      "source": "NASA APOD",
+      "source_id": "1531697",
+      "source_media_type": "image",
+      "image_status": "ok",
+      "updated_at": "2026-12-05T14:26:10Z"
+    },
     {
       "schema_version": "1.0.0",
       "date": "2026-12-04",

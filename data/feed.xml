@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:56:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:26:10 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>MESSENGER's First Day</title>
+      <link>https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under…<br/>Credit: NASA/JHU APL/CIW</description>
+    </item>
     <item>
       <title>Northern Mercury from BepiColombo</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-6-a-farewell-to-swift/</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <description>It is time to say goodbye to NASA's Neil Gehrels Swift Observatory. After nearly 22 years of service, the satellite re-entered Earth's atmosphere on November 4 at 7:39 EST over the North Sumatra region of Indonesia. The featured image is a mosaic created in 2018 using some of the first million images captured by the satellite's Ultraviolet/Optical Telescope. Swift had a combination of instruments, including an X-ray telescope and a gamma-ray telescope, that worked together to enable humanity to study, in unprecedented detail, the fastest and most energetic explosions in the universe. The most…<br/>Credit: NASA/Swift and AndreaMosaic</description>
-    </item>
-    <item>
-      <title>Enceladus in Silhouette</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image from November 1, 2009. The dramatic illumination reveals the plumes that continuously spew into space from the south pole of Saturn's 500 kilometer diameter moon. Discovered by Cassini in 2005, the icy plumes are likely connected to an ocean beneath the ice shell of Enceladus. They supply material directly to Saturn's outer, tenuous E ring and make the surface of Enceladus as reflective as snow. Across the scene, Saturn's icy rings scatter sunlight toward Cassini's cameras…<br/>Credit: Cassini Imaging Team, SSI, JPL, ESA, NASA</description>
     </item>
   </channel>
 </rss>
