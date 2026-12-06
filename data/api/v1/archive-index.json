@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-05T14:26:10Z",
-  "count": 11487,
+  "generated_at": "2026-12-06T14:28:25Z",
+  "count": 11488,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-06",
+      "title": "Parker: Sounds of the Solar Wind",
+      "media_type": "video",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "copyright": "NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-05",
       "title": "MESSENGER's First Day",

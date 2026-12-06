@@ -1,8 +1,27 @@
 {
   "schema_version": "1.0.0",
   "year": 2026,
-  "count": 339,
+  "count": 340,
   "records": [
+    {
+      "schema_version": "1.0.0",
+      "date": "2026-12-06",
+      "title": "Parker: Sounds of the Solar Wind",
+      "explanation": "What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations (heard first), hurricane-sounding whistler mode waves (heard next), and hard-to-describe dispersive chirping waves (heard last). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth, Jupiter, Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic rays impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences.\n\nTomorrow's picture: Andromeda Deep",
+      "media_type": "video",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=1600",
+      "hd_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=2400",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "copyright": "NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon",
+      "credit": "NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon",
+      "alt_text": "A video of the solar wind taken by the Parker Solar Probe.",
+      "source": "NASA APOD",
+      "source_id": "1532292",
+      "source_media_type": "video",
+      "image_status": "ok",
+      "updated_at": "2026-12-06T14:28:25Z"
+    },
     {
       "schema_version": "1.0.0",
       "date": "2026-12-05",
