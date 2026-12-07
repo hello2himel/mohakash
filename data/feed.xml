@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:28:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:06:20 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Deep Andromeda</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen…<br/>Credit: Kay Ogetay</description>
+    </item>
     <item>
       <title>Parker: Sounds of the Solar Wind</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</link>
@@ -17,8 +24,8 @@
     </item>
     <item>
       <title>MESSENGER's First Day</title>
-      <link>https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</guid>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description>One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under…<br/>Credit: NASA/JHU APL/CIW</description>
     </item>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <description>The sky glows with soft pinkish colors of fading twilight in this serendipitous mountaintop vista. Taken in subfreezing temperatures, the thoughtfully composed photo shows snowy, rugged peaks seen from a mountain pass on 2017 November 14. Below lies the village of La Villa, Alta Badia in Italy's Dolomite Alps. Above the nestled village lights, the constellation Ursa Major hangs over the northern horizon. But most stunning is the intense fireball meteor. It was captured during the camera's exposure by chance as it flashed east to west across the northern horizon, under Ursa Major's familiar…<br/>Credit: Ollie Taylor</description>
-    </item>
-    <item>
-      <title>De Gerlache-Kocher Massif</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>De Gerlache-Kocher massif looms on the visible horizon in this close-up of the edge of the Moon. The mountainous formation rises about 4 kilometers above its surroundings and is located very close to the lunar south pole. Boasting permanently shadowed crater floors that likely contain deposits of water ice and peaks that receive almost continuous sunlight for solar power generation, the south polar region is considered a prime location for the first human settlement on the Moon. In fact, De Gerlache-Kocher massif itself has been considered as a potential landing site for future crewed Artemis…<br/>Credit: Alejandro Sanz</description>
     </item>
   </channel>
 </rss>

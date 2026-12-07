@@ -1,9 +1,28 @@
 {
   "schema_version": "1.0.0",
   "year": 2026,
-  "generated_at": "2026-12-06T14:28:25Z",
-  "count": 340,
+  "generated_at": "2026-12-07T17:06:20Z",
+  "count": 341,
   "records": [
+    {
+      "schema_version": "1.0.0",
+      "date": "2026-12-07",
+      "title": "Deep Andromeda",
+      "explanation": "What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy. Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda.\n\nTomorrow's Picture: Roman Sees",
+      "media_type": "image",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1600",
+      "hd_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=2400",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "copyright": "Kay Ogetay",
+      "credit": "Kay Ogetay",
+      "alt_text": null,
+      "source": "NASA APOD",
+      "source_id": "1532246",
+      "source_media_type": "image",
+      "image_status": "ok",
+      "updated_at": "2026-12-07T17:06:20Z"
+    },
     {
       "schema_version": "1.0.0",
       "date": "2026-12-06",
@@ -32,7 +51,7 @@
       "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1600",
       "hd_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=2400",
       "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=480",
-      "apod_url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
       "copyright": "NASA/JHU APL/CIW",
       "credit": "NASA/JHU APL/CIW",
       "alt_text": "Two maps of a hemisphere of Mercury. One in black and white and one in color.",
@@ -40,7 +59,7 @@
       "source_id": "1531697",
       "source_media_type": "image",
       "image_status": "ok",
-      "updated_at": "2026-12-05T14:26:10Z"
+      "updated_at": "2026-12-07T17:06:20Z"
     },
     {
       "schema_version": "1.0.0",
