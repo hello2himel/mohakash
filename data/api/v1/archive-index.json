@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-07T17:06:20Z",
-  "count": 11489,
+  "generated_at": "2026-12-08T20:30:26Z",
+  "count": 11490,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "title": "Carina Nebula Complex from Roman Space Telescope",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "copyright": "NASA, STScI, Caltech/IPAC; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-07",
       "title": "Deep Andromeda",
