@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T20:30:26Z",
-  "count": 11490,
+  "generated_at": "2026-12-09T19:01:08Z",
+  "count": 11491,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "title": "Gaia Discovers Thousands of Potential Exoplanets",
+      "media_type": "video",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "copyright": "ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland)",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-08",
       "title": "Carina Nebula Complex from Roman Space Telescope",
