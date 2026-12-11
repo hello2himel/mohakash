@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T20:56:27Z",
-  "count": 11492,
+  "generated_at": "2026-12-11T22:01:00Z",
+  "count": 11493,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "title": "Galaxies in the Furnace",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "copyright": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-10",
       "title": "Toward the Galactic Center with Roman",
