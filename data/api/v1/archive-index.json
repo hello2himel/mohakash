@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-11T22:01:00Z",
-  "count": 11493,
+  "generated_at": "2026-12-12T20:48:25Z",
+  "count": 11494,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "title": "Phaethon's Brood",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "copyright": "Mikiya Sato ( Nippon Meteor Society )",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-11",
       "title": "Galaxies in the Furnace",
