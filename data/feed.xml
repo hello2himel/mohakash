@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:59:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:47:18 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Wings of the Seagull Nebula</title>
+      <link>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon. They are colored red from the glow of hydrogen gas. These wings were…<br/>Credit: Yaguang Wan</description>
+    </item>
     <item>
       <title>Geminid Meteors over MAGIC Telescopes</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-15-leonid-meteors-through-orion/</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <description>Where will the next meteor appear? Even during a meteor shower, it is practically impossible to know. Therefore, a good way to enjoy a meteor shower is to find a place where you can sit comfortably and monitor a great expanse of dark sky. And it may be satisfying to share this experience with a friend. The meteor shower depicted was the 2022 Leonids and the view is from Hainan, China looking out over the South China Sea. Meteor streaks captured over a few hours were isolated and added to a foreground image recorded earlier. Leonid meteor streaks trace back to the constellation of Leo and were…<br/>Credit: Luo Hongyang</description>
-    </item>
-    <item>
-      <title>Apollo 12 and Surveyor 3</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Put on your red/blue glasses and gaze across the western Ocean of Storms on the surface of the Moon. The 3D anaglyph shows Apollo 12 astronaut Pete Conrad visiting the Surveyor 3 spacecraft in November of 1969. Surveyor 3 had landed at the site on the inside slope of a small crater about 2 1/2 years earlier in April of 1967. Visible on the horizon beyond the far crater wall, Apollo 12's Lunar Module Intrepid touched down less than 200 meters (650 feet) away, easy moonwalking distance from the robotic Surveyor spacecraft. This stereo image was carefully created from two separate pictures…<br/>Credit: Apollo 12, Alan Bean - Stereo Image Copyright: Kevin Frank</description>
     </item>
   </channel>
 </rss>
