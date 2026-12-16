@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:47:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:16:57 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Filaments on the Rotating Sun</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn't solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “differential rotation,” meaning different parts rotate at different speeds. The…<br/>Credit: Alessandro Ravagnin (Unione Astrofili Italiani)</description>
+    </item>
     <item>
       <title>Wings of the Seagull Nebula</title>
       <link>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <description>How do stars form? To help answer this question, NASA used the James Webb Space Telescope to take the featured detailed image of the star-forming region NGC 7129 in infrared light. Star formation progresses when gravity pulls together massive amounts of gas, but soon things can get complicated when previously formed stars emit powerful jets and winds -- and some then explode. Opaque dust can form in the cool atmospheres of stars and, when dispersed, can obstruct visible-light images. Many stars can be seen to be forming in the featured image, with the young stars on the left, in the…<br/>Credit: NASA, ESA, CSA, STScI, JWST; Processing: A. Pagan (STScI)</description>
-    </item>
-    <item>
-      <title>Leonid Meteors Through Orion</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-15-leonid-meteors-through-orion/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-15-leonid-meteors-through-orion/</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Where will the next meteor appear? Even during a meteor shower, it is practically impossible to know. Therefore, a good way to enjoy a meteor shower is to find a place where you can sit comfortably and monitor a great expanse of dark sky. And it may be satisfying to share this experience with a friend. The meteor shower depicted was the 2022 Leonids and the view is from Hainan, China looking out over the South China Sea. Meteor streaks captured over a few hours were isolated and added to a foreground image recorded earlier. Leonid meteor streaks trace back to the constellation of Leo and were…<br/>Credit: Luo Hongyang</description>
     </item>
   </channel>
 </rss>
