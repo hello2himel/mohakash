@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T16:01:54Z",
-  "count": 11498,
+  "generated_at": "2026-12-17T11:43:57Z",
+  "count": 11499,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "title": "Geminids Between Winter Walnut Trees",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "copyright": "Eder Galway",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-16",
       "title": "LBN 777: the Baby Eagle Nebula",
