@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T10:49:22Z",
-  "count": 11501,
+  "generated_at": "2026-12-20T10:53:06Z",
+  "count": 11502,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "title": "Solstice: A Year of California Sunsets",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "copyright": "Aaron Wilhelm",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-19",
       "title": "Pinhole Panorama Solargraph",
