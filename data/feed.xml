@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:05:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:45:22 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Stars Dance and Sing with Gaia</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) Proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) Parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s…<br/>Credit: ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.</description>
+    </item>
     <item>
       <title>NGC 1365: The Great Barred Spiral Galaxy</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>If you stare into space for a long time, what might you see? At first, you might only see the usual brightest stars, but if your eyes (or camera) could continue to collect light, you would see increasingly more. In the direction of the featured image, after only a few minutes, you would begin to notice some regions without stars. As your staring continued, the dark region would become better defined, and after a full 20 hours, you would notice a strange dark structure. To celebrate, you use digital processing to brighten the image and enhance the colors. At the end, you might have an…<br/>Credit: David Cruz</description>
-    </item>
-    <item>
-      <title>Swirls and Colors on Jupiter from Juno</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What creates the colors in Jupiter's clouds? No one is sure. The thick atmosphere of Jupiter is mostly hydrogen and helium, elements which are colorless at the low temperatures of the Jovian cloud tops. Which trace molecules provide the colors remains a topic of research, although small amounts of ammonium hydrosulfide are one leading candidate. What is clear from the featured color-enhanced image -- and many similar images -- is that lighter clouds are typically higher up than darker ones. Pictured, light clouds swirl around reddish regions toward the lower right, while they appear to cover…<br/>Credit: NASA, Juno, SwRI, MSSS; Processing &amp; License: Matt Brealey, Seán Doran</description>
     </item>
   </channel>
 </rss>
