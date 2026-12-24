@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T12:32:49Z",
+  "generated_at": "2026-12-24T20:00:15Z",
   "count": 11506,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
@@ -17,9 +17,9 @@
       "date": "2026-12-23",
       "title": "The Missing Corpse in SNR G156.2+5.7",
       "media_type": "image",
-      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=480",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=480",
       "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "copyright": "Beman Astrophotography",
+      "copyright": "Kalecgos He, Moqi Wang, and Venturing into the Stars",
       "detail_path": "archive/2026.json"
     },
     {
