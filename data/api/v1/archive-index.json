@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T20:00:15Z",
-  "count": 11506,
+  "generated_at": "2026-12-25T12:18:23Z",
+  "count": 11507,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "title": "Star Forming Region S106: The Celestial Snow Angel",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "copyright": "X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-24",
       "title": "A Christmas Tree Star Cluster in X-Rays",

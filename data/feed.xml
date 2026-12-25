@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:18:23 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Star Forming Region S106: The Celestial Snow Angel</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How does an angel get its wings? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 (S106), observed in visible light by NASA’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory. At the center there is a massive, hot star called IRS4 (Infrared Source 4). It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old…<br/>Credit: X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare</description>
+    </item>
     <item>
       <title>A Christmas Tree Star Cluster in X-Rays</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Beauty is in the eye of the beholder. And there is much to behold in today's featured image. The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of the Milky Way as it apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from a latitude of approximately 2º south. It shows some prominent Milky Way features, such as dark dust lanes and colorful nebulas. But does the Galaxy really appear arched like a rainbow in the sky?…<br/>Credit: Ignacio Fernández</description>
-    </item>
-    <item>
-      <title>SPHEREx Seeing Through Dust</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>What is blocking the center of the Milky Way? During its 13 billion years, our Milky Way has collected a lot of dust. In contrast to the skin cells, dirt, pollen, and other debris that make up the dust behind your couch, cosmic dust is hundreds of times smaller and made of tiny compounds of oxygen, carbon, and other elements released into space when a star dies. Today’s video shows infrared light from the Milky Way’s center gathered by NASA’s SPHEREx satellite. Each false color in the video corresponds to the infrared color associated with the wavelength shown in the top left. In the…<br/>Credit: NASA/JPL-Caltech SPHEREx; data from NASA/IPAC IRSA. Processing: The Bright Nobles (Muhammet Mücahit Soylu, Serdar Aydın, Furkan Küpeli), ChronosphereX (chronospherex.com).</description>
     </item>
   </channel>
 </rss>
