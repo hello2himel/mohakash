@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T12:18:23Z",
-  "count": 11507,
+  "generated_at": "2026-12-26T11:43:58Z",
+  "count": 11508,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "title": "Starry Night by Jean-François Millet",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "copyright": "Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-25",
       "title": "Star Forming Region S106: The Celestial Snow Angel",
