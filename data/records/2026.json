@@ -1,8 +1,27 @@
 {
   "schema_version": "1.0.0",
   "year": 2026,
-  "count": 360,
+  "count": 361,
   "records": [
+    {
+      "schema_version": "1.0.0",
+      "date": "2026-12-27",
+      "title": "Geminid Meteors over the Mangyu Waterfall",
+      "explanation": "Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower. Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province, China. The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System.\n\nAPOD Submissions Gallery: Geminids 2026\nJigsaw Challenge: Astronomy Puzzle of the Day\nTomorrow's picture: a galaxy forms",
+      "media_type": "image",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=1600",
+      "hd_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2400",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "copyright": "Luo Hongyang",
+      "credit": "Luo Hongyang",
+      "alt_text": "See Explanation. Moving the cursor over the image will bring up an annotated version. Clicking on the image will bring up the highest resolution version available.",
+      "source": "NASA APOD",
+      "source_id": "1542010",
+      "source_media_type": "image",
+      "image_status": "ok",
+      "updated_at": "2026-12-27T11:51:11Z"
+    },
     {
       "schema_version": "1.0.0",
       "date": "2026-12-26",
