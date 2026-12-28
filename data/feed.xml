@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:51:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:25:29 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>Moon Corona, Halo, and Arcs over Manitoba</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Yes, but could you get to work on time if the Moon looked like this? As the photographer was preparing to drive to work, refraction, reflection, and even diffraction of moonlight from millions of falling ice crystals turned the familiar icon of our Moon into a menagerie of other-worldly halos and arcs. The featured scene was captured with three combined exposures in 2020 on a cold winter morning in Manitoba, Canada. The colorful rings are a corona caused by diffraction by small drops of water or ice near the direction of the Moon. Outside of that, a 22-degree halo was created by moonlight…<br/>Credit: Brent Mckean</description>
+    </item>
     <item>
       <title>Geminid Meteors over the Mangyu Waterfall</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center…<br/>Credit: FORS Team, 8.2-meter VLT Antu, ESO</description>
-    </item>
-    <item>
-      <title>Apollo 17 VIP Site Anaglyph</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with…<br/>Credit: Gene Cernan, Apollo 17, NASA; Anaglyph by Erik van Meijgaarden</description>
     </item>
   </channel>
 </rss>

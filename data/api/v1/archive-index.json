@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T11:51:11Z",
-  "count": 11509,
+  "generated_at": "2026-12-28T14:25:29Z",
+  "count": 11510,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "title": "Moon Corona, Halo, and Arcs over Manitoba",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "copyright": "Brent Mckean",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-27",
       "title": "Geminid Meteors over the Mangyu Waterfall",
