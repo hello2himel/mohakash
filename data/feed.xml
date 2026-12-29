@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:25:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:36:52 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>The Rings and Moons of Uranus</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These…<br/>Credit: NASA, ESA, CSA, STScI</description>
+    </item>
     <item>
       <title>Moon Corona, Halo, and Arcs over Manitoba</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't…<br/>Credit: Zubuyer Kaolin</description>
-    </item>
-    <item>
-      <title>Barnard 68: Dark Molecular Cloud</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center…<br/>Credit: FORS Team, 8.2-meter VLT Antu, ESO</description>
     </item>
   </channel>
 </rss>
