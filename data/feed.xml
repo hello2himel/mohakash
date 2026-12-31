@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:53:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:12:04 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>A Year of Launches</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more. In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando, Florida, USA. There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that…<br/>Credit: Steven Madow</description>
+    </item>
     <item>
       <title>Geminids Above the Road to a New Year</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust. The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula. Abell 35, however, does not fit in neatly with the other planetary nebulas. Ultraviolet light from the central binary’s white dwarf excites surrounding oxygen and hydrogen, causing the gas to glow blue and red, respectively. The system’s…<br/>Credit: Aldo Zanetti</description>
-    </item>
-    <item>
-      <title>Asteroids Didymos and Dimorphos After Impact</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can. To find out more details of what happened, though, ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to -- but impacted Dimorphos, on the…<br/>Credit: ESA, Hera mission</description>
     </item>
   </channel>
 </rss>

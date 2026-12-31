@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T12:53:48Z",
-  "count": 11512,
+  "generated_at": "2026-12-31T13:12:04Z",
+  "count": 11513,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2026-12-31",
+      "title": "A Year of Launches",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "copyright": "Steven Madow",
+      "detail_path": "archive/2026.json"
+    },
     {
       "date": "2026-12-30",
       "title": "Geminids Above the Road to a New Year",
