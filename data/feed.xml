@@ -5,9 +5,16 @@
     <link>https://mohakash.netlify.app</link>
     <description>Daily astronomy picture, archive and live wallpaper.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:12:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:43:34 GMT</lastBuildDate>
     <atom:link href="https://hello2himel.github.io/mohakash/feed.xml" rel="self" type="application/rss+xml" />
     <copyright>Image rights belong to their creators. Not affiliated with or endorsed by NASA.</copyright>
+    <item>
+      <title>An Atlas of the Southern Summer Sky</title>
+      <link>https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/</link>
+      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds. This image was taken over the rocky coastline of Te Arai, in New Zealand, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale…<br/>Credit: Zihang Zhou</description>
+    </item>
     <item>
       <title>A Year of Launches</title>
       <link>https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/</link>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>Here there be dragons? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg. It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara. What we see as the "egg" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars, possibly the result of an earlier merger in a triple star system. They orbit each other so closely that they can't be seen as…<br/>Credit: Anirudh Shastry</description>
-    </item>
-    <item>
-      <title>The Curious Case of Abell 35</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</link>
-      <guid isPermaLink="false">https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust. The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula. Abell 35, however, does not fit in neatly with the other planetary nebulas. Ultraviolet light from the central binary’s white dwarf excites surrounding oxygen and hydrogen, causing the gas to glow blue and red, respectively. The system’s…<br/>Credit: Aldo Zanetti</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,8 @@
 {
   "last_error": null,
-  "last_successful_sync": "2026-12-31T13:12:04Z",
-  "latest_available_date": "2026-12-31",
-  "record_count": 11513,
+  "last_successful_sync": "2027-01-01T13:43:34Z",
+  "latest_available_date": "2027-01-01",
+  "record_count": 11514,
   "source_endpoint": "https://science.nasa.gov/wp-json/wp/v2/apod-basic",
   "source_status": "ok"
 }

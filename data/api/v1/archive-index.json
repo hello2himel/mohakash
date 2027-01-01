@@ -1,9 +1,18 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T13:12:04Z",
-  "count": 11513,
+  "generated_at": "2027-01-01T13:43:34Z",
+  "count": 11514,
   "api_base_url": "https://hello2himel.github.io/mohakash/api/v1",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "title": "An Atlas of the Southern Summer Sky",
+      "media_type": "image",
+      "thumbnail_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=480",
+      "apod_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "copyright": "Zihang Zhou",
+      "detail_path": "archive/2027.json"
+    },
     {
       "date": "2026-12-31",
       "title": "A Year of Launches",
